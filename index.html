@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Independent UI modernization proposal for Mumbai municipal marriage registration. Demonstration only.">
+<title>Marriage Registration | BMC UI/UX Proposal</title>
+<link rel="stylesheet" href="styles.css">
+<script src="pickers.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="header">
+  <div class="header-inner">
+    <div class="brand"><div class="brand-mark" aria-hidden="true">M</div><div><div class="brand-name" data-t="brand">Mumbai Citizen Services</div><div class="brand-sub" data-t="independent">Independent design proposal · Not official</div></div></div>
+    <div class="header-tools">
+      <button class="language" id="language" type="button" aria-label="Switch to Marathi">मराठी</button>
+      <button class="text-size" id="textSize" type="button" aria-label="Increase text size">A<span>+</span></button>
+      <button class="help-btn" id="helpButton" type="button"><span class="question">?</span><span data-t="help">Help</span></button>
+    </div>
+  </div>
+</header>
+<div class="demo-bar"><div class="demo-inner"><span class="demo-dot"></span><span data-t="demoNotice">Independent prototype · Not an official BMC portal. Use fictional information only.</span><button type="button" id="demoFill" data-t="demoFill">Load sample application</button></div></div>
+<main id="main" class="page">
+  <div class="breadcrumb"><span data-t="citizen">Citizen services</span><span class="chev">/</span><span data-t="marriage">Marriage registration</span></div>
+  <div class="intro"><div><h1 data-t="pageTitle">Register your marriage</h1><p data-t="pageSub">Form D · Memorandum of Marriage</p></div><div class="session"><span class="session-dot"></span><span data-t="session">Demo session</span></div></div>
+  <div class="mobile-progress" id="mobileProgress"></div>
+  <div class="workspace">
+    <aside class="sidebar" aria-label="Application progress">
+      <div class="sidebar-card"><div class="side-title" data-t="application">Your application</div><div id="sideProgress"></div><nav id="stepNav"></nav><div class="side-footer"><button id="resetButton" class="plain-btn" type="button" data-t="restart">Restart demo</button></div></div>
+      <section class="guidance"><div class="guidance-title"><span class="question">?</span><span data-t="prepare">Before you begin</span></div><p data-t="prepareText">Keep age and address proofs, marriage details and witness information ready.</p><button id="docsButton" class="link-btn" type="button" data-t="checklistLink">View document checklist</button></section>
+    </aside>
+    <section id="stepPanel" class="main-card" aria-labelledby="stepHeading"></section>
+  </div>
+  <footer><div><strong data-t="footerBrand">UI/UX demonstration for BMC</strong><p data-t="footerText">All data is temporary and stays in this browser session. No official application or payment is created.</p></div><a href="https://portal.mcgm.gov.in/irj/portal/anonymous/qlamregistration" target="_blank" rel="noopener" data-t="official">Official BMC portal</a></footer>
+</main>
+<dialog id="infoDialog"><div class="dialog-header"><h2 id="dialogTitle"></h2><button class="close" type="button" aria-label="Close dialog">×</button></div><div id="dialogBody"></div><div class="dialog-actions"><button class="primary" type="button" id="dialogClose" data-t="close">Close</button><button class="primary" type="button" id="dialogConfirm" hidden>Restart demo</button></div></dialog>
+<div class="toast" id="toast" role="status" hidden></div>
+</body></html>
