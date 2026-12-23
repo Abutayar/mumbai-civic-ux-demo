@@ -108,3 +108,28 @@
 @media(max-height:650px){.sidebar{position:static;max-height:none}.header{position:static}.mobile-progress{position:static}.field,.witness-card,.form-section,#stepPanel{scroll-margin-top:10px}}
 @media print{.panel-footer{display:none!important}}
 .panel-body>.fields+.form-section{margin-top:25px;padding-top:20px;border-top:1px solid var(--line)}
+
+/* Full Form D: compact sections keep the original field inventory approachable. */
+.form-accordion{border:1px solid #d8e3ec;border-radius:12px;margin:12px 0;background:#fff;overflow:hidden}
+.form-accordion>summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:53px;padding:13px 16px;cursor:pointer;font-size:.94rem;font-weight:720;color:#244a65;background:#f7fafc}
+.form-accordion>summary::-webkit-details-marker{display:none}
+.form-accordion>summary:focus-visible{outline:3px solid #d69a43;outline-offset:-3px}
+.form-accordion[open]>summary{border-bottom:1px solid #dce6ee;background:#edf5fa}
+.accordion-arrow{width:9px;height:9px;border-bottom:2px solid #55758d;border-right:2px solid #55758d;transform:rotate(45deg);margin-right:3px;flex:none}
+.form-accordion[open]>summary .accordion-arrow{transform:rotate(225deg)}
+.accordion-body{padding:18px 16px}
+.form-section .form-accordion+.fields,.form-section .fields+.fields,.form-section .fields+.telephone-label{margin-top:18px}
+.form-section .form-accordion+.fields{margin-top:20px}
+.telephone-label{font-size:.85rem;font-weight:680;color:#4c6579;margin:19px 0 8px}
+.telephone-label+.fields{margin-bottom:17px}
+.computed-value,.field input[readonly]{display:block;min-height:46px;border:1px solid #d4dfe7;border-radius:9px;background:#f3f7fa;padding:10px 13px;color:#4a6579}
+.section-hint{margin:6px 0 12px;font-size:.84rem;color:var(--muted)}
+.proof-group{min-width:0;margin:17px 0 0;padding:13px 14px 14px;border:1px solid #dce6ed;border-radius:11px}
+.proof-group legend{padding:0 7px;font-weight:720;font-size:.9rem;color:#26465e}
+.proof-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.proof-options .check-row{min-height:46px;margin:0;padding:10px 11px;align-items:center}
+.proof-options .check-row input{margin:0}
+.proof-options .check-row strong{font-weight:550;font-size:.84rem}
+.proof-error{border-color:var(--danger)}
+.proof-error .section-hint{color:var(--danger)}
+@media(max-width:680px){.accordion-body{padding:14px 12px}.form-accordion>summary{padding:12px 13px}.proof-options{grid-template-columns:1fr}.proof-group{padding:10px}}
